@@ -1,0 +1,14 @@
+com\bookapp\ReadZone\controller\AdminController.class
+com\bookapp\ReadZone\controller\BookController$Totals.class
+com\bookapp\ReadZone\controller\AdminController$ProfileResponse.class
+com\bookapp\ReadZone\service\BookService.class
+com\bookapp\ReadZone\service\AdminService.class
+com\bookapp\ReadZone\controller\BookController.class
+com\bookapp\ReadZone\entity\Admin.class
+com\bookapp\ReadZone\ReadZoneApplication.class
+com\bookapp\ReadZone\repository\AdminRepository.class
+com\bookapp\ReadZone\serviceimplementation\BookServiceImplementation.class
+com\bookapp\ReadZone\serviceimplementation\AdminServiceImplementation.class
+com\bookapp\ReadZone\config\WebConfig.class
+com\bookapp\ReadZone\entity\Book.class
+com\bookapp\ReadZone\repository\BookRepository.class

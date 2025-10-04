@@ -1,0 +1,8 @@
+package com.bookapp.ReadZone.entity;
+
+public class Snippet {
+	public static void main(String[] args) {
+		Book 
+	}
+}
+
